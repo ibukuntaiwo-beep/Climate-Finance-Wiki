@@ -10,8 +10,8 @@ stats:
   - { value: "115", label: "Islands" }
   - { value: "2018", label: "World's First" }
 seeAlso:
-  - { title: "Green Bonds", category: "Concepts", description: "The sovereign labelled bond category that the blue bond extended to ocean conservation.", slug: "green-bonds" }
-  - { title: "Development Finance Institutions", category: "Concepts", description: "The World Bank guarantee and concessional financing that made the deal viable.", slug: "development-finance-institutions" }
+  - { title: "Green Bonds", category: "Instruments", description: "The sovereign labelled bond category that the blue bond extended to ocean conservation.", slug: "green-bonds" }
+  - { title: "Development Finance Institutions", category: "Actors", description: "The World Bank guarantee and concessional financing that made the deal viable.", slug: "development-finance-institutions" }
   - { title: "Climate Finance", category: "Concepts", description: "Small island states as both frontline climate victims and financial innovators.", slug: "climate-finance" }
   - { title: "Adaptation vs Mitigation", category: "Concepts", description: "The blue bond funded adaptation measures for a country facing existential sea-level risk.", slug: "adaptation-vs-mitigation" }
 unexpected:

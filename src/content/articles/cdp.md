@@ -14,7 +14,7 @@ seeAlso:
   - { title: "TCFD", category: "Frameworks", description: "The disclosure framework CDP's climate questionnaire is aligned with.", slug: "tcfd" }
   - { title: "GHG Scopes", category: "Concepts", description: "The emissions categories that underpin all CDP disclosures.", slug: "ghg-scopes" }
   - { title: "Climate Action 100+", category: "Actors", description: "Investor coalition that uses CDP data to assess corporate climate performance.", slug: "climate-action-100-plus" }
-  - { title: "IFRS S1 and S2", category: "Frameworks", description: "The mandatory standards CDP's questionnaire increasingly maps to.", slug: "ifrs-s1-and-s2" }
+  - { title: "IFRS S1 and S2", category: "Frameworks", description: "The mandatory standards CDP's questionnaire increasingly maps to.", slug: "ifrs-s1-s2" }
 unexpected:
   headline: "Declining to answer CDP is technically voluntary, but practically costly"
   body: "Over 680 financial institutions with $130 trillion in combined assets back CDP's disclosure requests. Ignoring a questionnaire backed by your major shareholders earns an F grade that shows up on investor screens, making non-disclosure a reputational and relational risk, not just an information gap."

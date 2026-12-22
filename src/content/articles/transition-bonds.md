@@ -14,7 +14,7 @@ seeAlso:
   - { title: "Sustainability-Linked Bonds", category: "Instruments", description: "Bonds that hold issuers accountable for company-level sustainability targets.", slug: "sustainability-linked-bonds" }
   - { title: "Greenwashing", category: "Concepts", description: "The risk of misleading claims, especially acute where standards are absent.", slug: "greenwashing" }
   - { title: "Just Transition", category: "Concepts", description: "The social dimension of decarbonising high-carbon industries and communities.", slug: "just-transition" }
-  - { title: "Transition Pathway Initiative", category: "Frameworks", description: "Sector-specific benchmarks for assessing transition plan ambition.", slug: "transition-pathway-initiative" }
+  - { title: "Transition Pathway Initiative", category: "Actors", description: "Sector-specific benchmarks for assessing transition plan ambition.", slug: "transition-pathway-initiative" }
 unexpected:
   headline: "A Brazilian meat producer issued a transition bond"
   body: "Notable early issuers include Japan Airlines, Mitsubishi Heavy Industries, Italian gas company Snam, and Brazilian meat producer Marfrig. The diversity of sectors using the label illustrates how contested, and how broad, its definition remains."

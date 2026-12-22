@@ -12,7 +12,7 @@ stats:
 seeAlso:
   - { title: "Green Bonds", category: "Instruments", description: "The debt instrument the Principles define and govern.", slug: "green-bonds" }
   - { title: "Sustainability-Linked Bonds", category: "Instruments", description: "A distinct instrument where terms are tied to targets, not use of proceeds.", slug: "sustainability-linked-bonds" }
-  - { title: "Greenium", category: "Concepts", description: "The pricing premium green bonds sometimes command, and the incentive to mislabel.", slug: "greenium" }
+  - { title: "Greenium", category: "Instruments", description: "The pricing premium green bonds sometimes command, and the incentive to mislabel.", slug: "the-greenium" }
   - { title: "EU Taxonomy", category: "Frameworks", description: "The classification system the EU Green Bond Standard requires full alignment with.", slug: "eu-taxonomy" }
   - { title: "Greenwashing", category: "Concepts", description: "The risk at the heart of green bond credibility debates.", slug: "greenwashing" }
 unexpected:

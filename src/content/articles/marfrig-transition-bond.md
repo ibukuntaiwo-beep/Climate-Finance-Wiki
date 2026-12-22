@@ -9,9 +9,9 @@ stats:
   - { value: "~$1B", label: "Cattle purchases linked to deforested Amazon land" }
   - { value: "2019", label: "Year Issued" }
 seeAlso:
-  - { title: "Transition Bonds", category: "Concepts", description: "The instrument category whose credibility the Marfrig case challenged.", slug: "transition-bonds" }
+  - { title: "Transition Bonds", category: "Instruments", description: "The instrument category whose credibility the Marfrig case challenged.", slug: "transition-bonds" }
   - { title: "Greenwashing", category: "Concepts", description: "Labelling a bond &lsquo;transition&rsquo; without adequate standards as a form of misleading claim.", slug: "greenwashing" }
-  - { title: "Green Bonds", category: "Concepts", description: "The use-of-proceeds instrument that transition bonds are meant to extend to harder-to-abate sectors.", slug: "green-bonds" }
+  - { title: "Green Bonds", category: "Instruments", description: "The use-of-proceeds instrument that transition bonds are meant to extend to harder-to-abate sectors.", slug: "green-bonds" }
   - { title: "Just Transition", category: "Concepts", description: "The social dimension of economic transition, particularly relevant in agriculture and land use.", slug: "just-transition" }
 unexpected:
   headline: "The board chairman ran the feedlots"

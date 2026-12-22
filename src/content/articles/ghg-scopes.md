@@ -15,7 +15,7 @@ seeAlso:
   - { title: "Net Zero vs Carbon Neutral", category: "Concepts", description: "A credible net zero commitment must cover all three scopes.", slug: "net-zero-vs-carbon-neutral" }
   - { title: "Stranded Assets", category: "Concepts", description: "Fossil fuel reserves whose Scope 3 liability makes them unviable under ambitious climate scenarios.", slug: "stranded-assets" }
   - { title: "TCFD", category: "Frameworks", description: "Disclosure framework increasingly requiring Scope 3 reporting.", slug: "tcfd" }
-  - { title: "Science Based Targets Initiative", category: "Frameworks", description: "Requires net zero targets to cover material Scope 3 emissions.", slug: "science-based-targets-initiative" }
+  - { title: "Science Based Targets Initiative", category: "Actors", description: "Requires net zero targets to cover material Scope 3 emissions.", slug: "science-based-targets-initiative" }
 unexpected:
   headline: "A bank's real climate impact is not its offices, it is what it finances"
   body: "For financial institutions, Scope 3 includes financed emissions, the climate impact of their loans and investments. A bank's direct emissions from offices and servers are trivial compared to the carbon embedded in the companies it finances, which is why financed emissions have become a central accountability metric."

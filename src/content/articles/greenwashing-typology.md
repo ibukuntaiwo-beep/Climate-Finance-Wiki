@@ -11,7 +11,7 @@ seeAlso:
   - { title: "Greenwashing", category: "Concepts", description: "The broader phenomenon these six patterns describe.", slug: "greenwashing" }
   - { title: "Net Zero vs Carbon Neutral", category: "Concepts", description: "A common greenlabeling flashpoint.", slug: "net-zero-vs-carbon-neutral" }
   - { title: "Climate Litigation", category: "Concepts", description: "Legal action increasingly targeting specific greenwashing patterns.", slug: "climate-litigation" }
-  - { title: "Science Based Targets Initiative", category: "Frameworks", description: "Addresses greenrinsing by requiring public interim milestones.", slug: "science-based-targets-initiative" }
+  - { title: "Science Based Targets Initiative", category: "Actors", description: "Addresses greenrinsing by requiring public interim milestones.", slug: "science-based-targets-initiative" }
   - { title: "SFDR", category: "Frameworks", description: "EU regulation designed to make greenlabeling in financial products legally actionable.", slug: "sfdr" }
 unexpected:
   headline: "The opposite of greenwashing is also a problem"

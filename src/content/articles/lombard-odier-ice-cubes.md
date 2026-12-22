@@ -11,8 +11,8 @@ stats:
 seeAlso:
   - { title: "Transition Risks", category: "Concepts", description: "Burning logs are the corporate embodiment of transition risk, high-emitting with no credible plan.", slug: "transition-risks" }
   - { title: "Stranded Assets", category: "Concepts", description: "Burning logs as the company-level version of stranded asset risk.", slug: "stranded-assets" }
-  - { title: "Transition Bonds", category: "Concepts", description: "Ice cubes are the investment rationale for financing transitioning companies.", slug: "transition-bonds" }
-  - { title: "Science Based Targets Initiative", category: "Frameworks", description: "The framework that validates whether a company&rsquo;s decarbonisation trajectory is credible.", slug: "science-based-targets-initiative" }
+  - { title: "Transition Bonds", category: "Instruments", description: "Ice cubes are the investment rationale for financing transitioning companies.", slug: "transition-bonds" }
+  - { title: "Science Based Targets Initiative", category: "Actors", description: "The framework that validates whether a company&rsquo;s decarbonisation trajectory is credible.", slug: "science-based-targets-initiative" }
 unexpected:
   headline: "The dirtiest companies might be the best climate investments"
   body: "Lombard Odier&rsquo;s framework argues that a high-emitting steel or cement company actively decarbonising, an &lsquo;ice cube&rsquo;, may be a better climate investment than a clean-tech solutions provider with flat growth. The transition value is created in the act of decarbonising, not in being already green. This counterintuitive insight reframes the entire debate between divestment and engagement."

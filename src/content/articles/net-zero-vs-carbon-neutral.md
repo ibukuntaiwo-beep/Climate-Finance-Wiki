@@ -12,7 +12,7 @@ stats:
 seeAlso:
   - { title: "Carbon Offsets", category: "Instruments", description: "The mechanism that enables carbon neutrality, and where greenwashing risk is highest.", slug: "carbon-offsets" }
   - { title: "Greenwashing", category: "Concepts", description: "Misleading environmental claims, the net zero vs carbon neutral gap is a common flashpoint.", slug: "greenwashing" }
-  - { title: "Science Based Targets Initiative", category: "Frameworks", description: "The primary standard-setter for credible corporate net zero definitions.", slug: "science-based-targets-initiative" }
+  - { title: "Science Based Targets Initiative", category: "Actors", description: "The primary standard-setter for credible corporate net zero definitions.", slug: "science-based-targets-initiative" }
   - { title: "GHG Scopes", category: "Concepts", description: "The emissions accounting framework that defines what must be reduced under net zero.", slug: "ghg-scopes" }
   - { title: "Climate Litigation", category: "Concepts", description: "Legal challenges to unsubstantiated net zero and carbon neutral claims.", slug: "climate-litigation" }
 unexpected:

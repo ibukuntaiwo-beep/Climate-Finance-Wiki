@@ -11,7 +11,7 @@ stats:
   - { value: "2024", label: "Dissolved, legacy absorbed by ISSB" }
 seeAlso:
   - { title: "IFRS S1 and S2", category: "Frameworks", description: "The ISSB standards that inherited and formalised TCFD's legacy.", slug: "ifrs-s1-s2" }
-  - { title: "Mark Carney and the Tragedy of the Horizon", category: "Actors", description: "The speech and the person that catalysed TCFD's creation.", slug: "mark-carney-and-the-tragedy-of-the-horizon" }
+  - { title: "Mark Carney and the Tragedy of the Horizon", category: "Actors", description: "The speech and the person that catalysed TCFD's creation.", slug: "mark-carney" }
   - { title: "Physical Risks", category: "Concepts", description: "One half of TCFD's climate risk taxonomy.", slug: "physical-risks" }
   - { title: "Transition Risks", category: "Concepts", description: "The other half, financial consequences of moving to a low-carbon economy.", slug: "transition-risks" }
   - { title: "GHG Scopes", category: "Concepts", description: "The emissions categories TCFD's metrics pillar connects to.", slug: "ghg-scopes" }

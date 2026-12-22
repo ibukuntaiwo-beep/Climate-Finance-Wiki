@@ -10,10 +10,10 @@ stats:
   - { value: "$11B", label: "ENEL bonds subject to penalty coupon if targets missed" }
   - { value: "2019", label: "Market Created" }
 seeAlso:
-  - { title: "Sustainability-Linked Bonds", category: "Concepts", description: "The instrument category ENEL invented with its 2019 issuance.", slug: "sustainability-linked-bonds" }
-  - { title: "Green Bonds", category: "Concepts", description: "The predecessor instrument that ties proceeds to green projects, rather than outcomes.", slug: "green-bonds" }
-  - { title: "The Greenium", category: "Concepts", description: "ENEL&rsquo;s 2019 pricing provided early evidence that investors pay a premium for sustainable bonds.", slug: "the-greenium" }
-  - { title: "Transition Bonds", category: "Concepts", description: "Instruments for hard-to-abate sectors, the category SLBs helped unlock.", slug: "transition-bonds" }
+  - { title: "Sustainability-Linked Bonds", category: "Instruments", description: "The instrument category ENEL invented with its 2019 issuance.", slug: "sustainability-linked-bonds" }
+  - { title: "Green Bonds", category: "Instruments", description: "The predecessor instrument that ties proceeds to green projects, rather than outcomes.", slug: "green-bonds" }
+  - { title: "The Greenium", category: "Instruments", description: "ENEL&rsquo;s 2019 pricing provided early evidence that investors pay a premium for sustainable bonds.", slug: "the-greenium" }
+  - { title: "Transition Bonds", category: "Instruments", description: "Instruments for hard-to-abate sectors, the category SLBs helped unlock.", slug: "transition-bonds" }
 unexpected:
   headline: "Missing targets was the mechanism working as designed"
   body: "When ENEL triggered coupon step-ups on approximately $11 billion of bonds after missing sustainability targets, critics called it a failure. But the step-up mechanism was designed precisely for this scenario: investors received higher returns as compensation for underperformance, and ENEL paid a financial price. The question was not whether accountability worked, but whether 25 basis points was enough of a deterrent."

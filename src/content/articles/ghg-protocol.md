@@ -12,7 +12,7 @@ stats:
   - { value: "7 gases", label: "Covered (as CO2e)" }
 seeAlso:
   - { title: "GHG Scopes", category: "Concepts", description: "The three-scope framework the GHG Protocol created.", slug: "ghg-scopes" }
-  - { title: "Science Based Targets Initiative", category: "Frameworks", description: "The target-setting framework built on top of GHG Protocol accounting.", slug: "science-based-targets-initiative" }
+  - { title: "Science Based Targets Initiative", category: "Actors", description: "The target-setting framework built on top of GHG Protocol accounting.", slug: "science-based-targets-initiative" }
   - { title: "TCFD", category: "Frameworks", description: "The disclosure framework whose metrics pillar relies on GHG Protocol.", slug: "tcfd" }
   - { title: "Cap-and-Trade", category: "Instruments", description: "Carbon market systems that draw on GHG Protocol accounting principles.", slug: "cap-and-trade" }
   - { title: "Carbon Offsets", category: "Instruments", description: "Credit mechanisms whose measurement depends on GHG Protocol methodologies.", slug: "carbon-offsets" }
