@@ -15,7 +15,7 @@ import { url } from '../lib/url';
     <div class="foot-links">
       <a href={url('/privacy/')}>Privacy</a>
       <a href={url('/terms/')}>Terms</a>
-      <span>&copy; 2026 Red Barrow</span>
+      <span>&copy; <span data-year>{new Date().getFullYear()}</span> Red Barrow</span>
     </div>
   </div>
 </footer>

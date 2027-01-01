@@ -131,6 +131,9 @@ const jsonLd = schemaType === 'Article' ? {
 
   <SearchOverlay />
 
+  <!-- The footer year is written at build time; this keeps it current between builds. -->
+  <script is:inline>document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });</script>
+
   <script is:inline>
     // Nav scroll shadow with rAF throttle
     (function() {
